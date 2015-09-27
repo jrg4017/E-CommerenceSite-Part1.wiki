@@ -12,4 +12,4 @@ The site being created is essentially a store in which a customer may purchase i
 5. When clicking on the "Add to cart" button, the item's quantity is decreased by one
 6. Parameterized queries in prepared statements for any PHP PDO code
 
-For the complete requirements see the [[Requirements]] and [[Rubric]] wiki pages.
+For the complete requirements see the [[Requirements]] and [[Project Rubric]] wiki pages.
