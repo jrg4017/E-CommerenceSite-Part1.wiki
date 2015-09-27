@@ -1,5 +1,4 @@
 #Project 1: Begin to build basic E-Commerce Site
-***
 
 For starters…							
 
@@ -9,7 +8,6 @@ For starters…
 Please pay attention to directory and file names.  Also, make sure you include a link to your project along with any username and passwords in the dropbox.
 
 ##Requirements
-***
 
 * This site will consist of at least 4 PHP files: index.php,  cart.php, admin.php and LIB_project1.php
 * Each page will share common graphic elements, and will have a global navigation system that links to every other page.  These common elements MUST be achieved through the use of functions or a template system.  Points will be deducted if common code (html or php) is copied on more than one page.
