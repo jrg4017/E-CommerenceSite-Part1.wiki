@@ -1,3 +1,3 @@
-[[Home]]
-[[Requirements]]
-[[Project Rubric]]
+* [[Home]]
+* [[Requirements]]
+* [[Project Rubric]]
